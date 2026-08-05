@@ -1,0 +1,6 @@
+{
+  "name": "Atacadão do Jeans",
+  "description": "Website para o Atacadão do Jeans (ADJ), apresentando coleções, endereços de lojas físicas e canais de atendimento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
